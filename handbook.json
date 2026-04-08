@@ -1,0 +1,21 @@
+{
+  "name": "AI Safety Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "ai",
+  "type": "knowledge-handbook",
+  "description": "AI and machine learning engineering standards and best practices",
+  "tags": [
+    "handbook",
+    "standards",
+    "principles",
+    "ai",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
